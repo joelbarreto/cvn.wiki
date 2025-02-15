@@ -1,5 +1,6 @@
 
-*** Table of Contents ***
+## Table of Contents
+
 - [Background](#background)
 - [Hosting Platform](#hosting-platform)
   - [Cloudflare](#cloudflare)
